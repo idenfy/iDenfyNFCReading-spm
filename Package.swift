@@ -3,18 +3,18 @@
 
 import PackageDescription
 
-let version = "9.2.9"
+let version = "9.3.0"
 
 enum Checksums {
-    static let iDenfyInternalLoggerChecksum = "dc6401c1ffa57a6621ac0ead8af30a4be4c9304e7b6effd9859141a5d873fb27"
-    static let FaceTecSDKChecksum = "6a90c735d610ca637fe4a8994412d043bd2553d9dbec83b577734d77adadfbbb"
-    static let iDenfyLivenessChecksum = "122f5896c9e70751a5f82c57383b8711597318620fd53edc01064026949b9383"
-    static let idenfyviewsChecksum = "ef19e8d4812368beccb8136c4f3ba1ca96abcfe66ebc56a42ead420e4efe7712"
-    static let iDenfySDKChecksum = "221b94d472547526b506c9bb6a49be124fabf148947414b31c8156285f999c9b"
-    static let idenfycoreChecksum = "c20c3cc9f41d747e4f8359ef5ab0de787c6395b3d202fa16961375155ae1b38c"
-    static let idenfyNFCReadingChecksum = "28990976e1ac71b63cd1222cbe24ea797818cfa0ab71d0160cb6c65811288f2b"
-    static let openSSLChecksum = "0ff8e721c5269be0750f4a7b612c22ec78ad27cced877b9065c52b5ddee28301"
-    static let iDenfyBlurGlareDetectionChecksum = "d44b1c7a9860f70a6772449d663d5e54548c3879c9b18251016fb54fb6198622"
+    static let iDenfyInternalLoggerChecksum = "c1330c38d85189b8b033513e544b2373e7b6d72f93372916d832941c15d6fa2f"
+    static let FaceTecSDKChecksum = "943917878c750babcb8f760fa24990aa7430de5652a41425d62e72dd98d6154f"
+    static let iDenfyLivenessChecksum = "f39b77d0d959f5346034654ae8dced11bb7161c1ebd2503723e390f09bab2232"
+    static let idenfyviewsChecksum = "8cdd349f318491ea2796cc4987de26cd606c2ab7363f051296b5d60fd910636b"
+    static let iDenfySDKChecksum = "fb0262639652dfdb2338a614715d2ff4213b14e14e7c251044e9e606b56e6e8e"
+    static let idenfycoreChecksum = "54cb0c67fc18811e9e0de4880caedc590f24afa0a4181cb71700483f6e8f1f1b"
+    static let idenfyNFCReadingChecksum = "29ebb428ac07c7a288f891359aece238aad46060048e4c597bc351118866b591"
+    static let openSSLChecksum = "908021a868cbf01842954bcc0d4ad2c70d346e7da5b4b34d4bc0eb8cde0d3f69"
+    static let iDenfyBlurGlareDetectionChecksum = "779b9652fe878a03094e83ae11e468ee7c4433ad8cb85cd6ca8b07b377b70cf5"
 }
 
 let package = Package(
